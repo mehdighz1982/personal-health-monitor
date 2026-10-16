@@ -14,7 +14,7 @@ A private responsive web/PWA interface, plus optional ChatGPT Apps SDK/MCP inter
 - `docs/security.md`: threat model and privacy gates.
 - `docs/implementation-plan.md`: milestones and acceptance criteria.
 - `AGENTS.md`: instructions for Codex.
-- `issues/`: prepared GitHub issue descriptions.
+- [GitHub Issues](https://github.com/mehdighz1982/personal-health-monitor/issues): six tracked implementation issues.
 
 ## Work architecture handoff
 - `docs/integration-feasibility.md`: verified integration boundaries and approvals.
